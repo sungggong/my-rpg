@@ -12,11 +12,12 @@
       <p class="eyebrow">Stage 1 · 시작의 마을</p>
       <h1>전사의 첫 걸음</h1>
       <p class="description">
-        방향키 또는 WASD로 파란 전사를 움직여 보세요. 마을 경계 밖으로는 나갈 수 없습니다.
+        방향키 또는 WASD로 방패와 칼을 든 픽셀 전사를 움직여 보세요. 마우스 좌클릭으로 기본 평타를 사용할 수 있습니다.
       </p>
       <div class="controls" aria-label="조작 안내">
         <span>↑ ↓ ← →</span>
         <span>W A S D</span>
+        <span>좌클릭 평타</span>
       </div>
     </section>
 
@@ -24,6 +25,7 @@
       <canvas id="gameCanvas" width="960" height="540" aria-label="시작의 마을 게임 화면"></canvas>
       <div class="status-bar">
         <span id="positionText">X: 0 · Y: 0</span>
+        <span id="combatText">좌클릭으로 기본 평타</span>
         <span>마을 경계 충돌 활성화</span>
       </div>
     </section>
